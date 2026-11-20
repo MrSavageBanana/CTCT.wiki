@@ -36,6 +36,7 @@ Add a website to be blocked for some time <br>(see [DURATION](#duration-format) 
 ```bash
 CTCT.sh --add-website <website:DURATION>
 ```
+
 **DURATION FORMAT**
 <a id="duration-format"></a>
   DURATION uses natural language to specify how long the focus lasts.

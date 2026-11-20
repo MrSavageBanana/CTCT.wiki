@@ -36,6 +36,7 @@ Add a file or directory to be uneditable for some time <br>(see [DURATION](#dura
 ```bash
 CTCT.sh --add-file <file:DURATION>
 ```
+
 **DURATION FORMAT**
 <a id="duration-format"></a>
   DURATION uses natural language to specify how long the focus lasts.
