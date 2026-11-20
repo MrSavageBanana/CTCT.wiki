@@ -39,13 +39,13 @@ CTCT.sh --add-website <website:DURATION>
 
 **DURATION FORMAT**
 <a id="duration-format"></a>
-  DURATION uses natural language to specify how long the focus lasts.
-  Examples:
-    **'3 min'**           ends the focus in 3 minutes
-    **'3 days 2 hours'**  ends the focus in 3 days and 2 hours
-    **'3 friday'**        ends the focus 3 fridays from now
-    **'sunday'**          ends the focus the next sunday
-    **'tomorrow 12am'**   ends the focus at 12:00 AM tomorrow
+  DURATION uses natural language to specify how long the focus lasts.<b>
+  Examples:<b>
+    **'3 min'**           ends the focus in 3 minutes<b>
+    **'3 days 2 hours'**  ends the focus in 3 days and 2 hours<b>
+    **'3 friday'**        ends the focus 3 fridays from now<b>
+    **'sunday'**          ends the focus the next sunday<b>
+    **'tomorrow 12am'**   ends the focus at 12:00 AM tomorrow<b>
 
 ## How to input the website correctly:
 1. Choose the website you want to block   
